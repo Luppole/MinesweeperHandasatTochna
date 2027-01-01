@@ -1,3 +1,15 @@
+# Minesweeper for Android, the school version
+
+This is the project as I handed it in for my final high school exam in software engineering (5 units). It is kept here as it was.
+
+**The game goes on in [MinesweeperHandasatTochnaPublic](https://github.com/Luppole/MinesweeperHandasatTochnaPublic).** That version has boards that never need a guess, codes for playing against friends, a board of the day, and works without a server.
+
+This version used Firebase for accounts, friends and the shared leaderboard, and its database has been shut off, so the accounts no longer work. It also has two things that the new version doesn't: it speaks, and it reacts to the movement of the phone.
+
+The full description in Hebrew is below.
+
+---
+
 # **🎮 פרויקט מסכם בהנדסת תוכנה - 5 יח"ל**  
 ### 🧑‍💻 איתמר פרץ כהן - ת.ז REDACTED  
 
